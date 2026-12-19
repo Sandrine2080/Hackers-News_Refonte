@@ -1,0 +1,78 @@
+.placeholder {
+  padding: 72px 0 96px;
+  background-image: radial-gradient(rgba(255, 102, 0, 0.14) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.placeholder__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 600px;
+  padding: 56px 28px 48px;
+  background: #fff;
+  border: 1px solid rgba(23, 23, 23, 0.05);
+  border-radius: 20px;
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+.placeholder__art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 132px;
+  height: 132px;
+}
+.placeholder__ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(255, 102, 0, 0.4);
+}
+.placeholder__ring--outer {
+  inset: 0;
+  animation: ring-pulse 5s ease-in-out infinite;
+}
+.placeholder__ring--inner {
+  inset: 22px;
+  border-style: solid;
+  border-color: rgba(255, 102, 0, 0.22);
+  animation: ring-pulse 5s ease-in-out infinite 1.2s;
+}
+.placeholder__icon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: var(--orange-pale);
+  color: var(--orange);
+}
+@keyframes ring-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.5;
+  }
+}
+.placeholder__title {
+  margin-top: 28px;
+  font-size: clamp(1.6rem, 3.4vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.placeholder__heading {
+  margin-top: 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--orange-ink);
+}
+.placeholder__message {
+  max-width: 46ch;
+  margin: 10px 0 28px;
+  color: var(--gray-text);
+  line-height: 1.65;
+  text-wrap: pretty;
+}

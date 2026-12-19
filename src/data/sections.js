@@ -1,0 +1,37 @@
+import {
+  BookOpen,
+  Briefcase,
+  CalendarDays,
+  CircleHelp,
+  FileText,
+  FolderKanban,
+  Info,
+  Lightbulb,
+  LogIn,
+  Mail,
+  MessagesSquare,
+  Newspaper,
+  ShieldCheck,
+  SquarePen,
+  Users,
+} from "lucide-react";
+
+/** Sections du site pas encore développées : chaque slug affiche un espace réservé. */
+export const SECTIONS = {
+  communaute: { title: "Communauté", Icon: Users },
+  discussions: { title: "Discussions", Icon: MessagesSquare },
+  projets: { title: "Projets", Icon: FolderKanban },
+  emplois: { title: "Emplois", Icon: Briefcase },
+  membres: { title: "Membres", Icon: Users },
+  evenements: { title: "Événements", Icon: CalendarDays },
+  articles: { title: "Articles", Icon: Newspaper },
+  guides: { title: "Guides", Icon: BookOpen },
+  conseils: { title: "Conseils", Icon: Lightbulb },
+  faq: { title: "FAQ", Icon: CircleHelp },
+  conditions: { title: "Conditions d'utilisation", Icon: FileText },
+  confidentialite: { title: "Confidentialité", Icon: ShieldCheck },
+  contact: { title: "Contact", Icon: Mail },
+  "a-propos": { title: "À propos", Icon: Info },
+  connexion: { title: "Connexion", Icon: LogIn },
+  publier: { title: "Publier", Icon: SquarePen },
+};

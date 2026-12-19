@@ -1,0 +1,128 @@
+.footer {
+  background: #fff;
+  border-top: 1px solid rgba(23, 23, 23, 0.06);
+}
+.footer__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 2fr);
+  gap: 48px;
+  padding: 56px 0 40px;
+}
+.footer__about {
+  max-width: 38ch;
+  margin-top: 16px;
+  color: var(--gray-text);
+  font-size: 14px;
+  line-height: 1.65;
+}
+.footer__more {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--orange-ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+.footer__more:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.footer__columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+.footer__heading {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+.footer__links a {
+  color: var(--gray-text);
+  font-size: 14px;
+  transition: color 0.18s ease, padding-left 0.18s ease;
+}
+.footer__links a:hover {
+  color: var(--orange-ink);
+  padding-left: 3px;
+}
+.footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 0 28px;
+  border-top: 1px solid rgba(23, 23, 23, 0.06);
+  color: var(--gray-text);
+  font-size: 12px;
+}
+.footer__social {
+  display: flex;
+  gap: 6px;
+}
+.footer__social a {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  color: var(--gray);
+  transition: color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+}
+.footer__social a:hover {
+  color: var(--orange);
+  background: var(--orange-pale);
+  transform: translateY(-2px);
+}
+
+/* Accordéon mobile */
+.footer__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.footer__toggle svg {
+  transition: transform 0.22s ease;
+}
+.footer__toggle svg.is-open {
+  transform: rotate(180deg);
+}
+.footer__column--accordion {
+  border-top: 1px solid rgba(23, 23, 23, 0.06);
+}
+.footer__column--accordion .footer__links {
+  margin: 0;
+  padding-bottom: 16px;
+}
+
+@media (max-width: 860px) {
+  .footer__top {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+@media (max-width: 640px) {
+  .footer__top {
+    padding: 40px 0 24px;
+  }
+  .footer__columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
